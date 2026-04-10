@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Chỉnh sửa món ăn</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 40px;">
+
+<h2>Chỉnh sửa thông tin món ăn</h2>
+
+<form th:action="@{/bai3/update}" th:object="${dish}" method="post" style="max-width: 400px;">
+
+    <div style="margin-bottom: 15px;">
+        <label>Mã Món (ID):</label><br>
+        <input type="text" th:field="*{id}" readonly style="background-color: #eee; width: 100%; padding: 8px;">
+    </div>
+
+    <div style="margin-bottom: 15px;">
+        <label>Tên Món Ăn:</label><br>
+        <input type="text" th:field="*{name}" style="width: 100%; padding: 8px;" required>
+    </div>
+
+    <div style="margin-bottom: 15px;">
+        <label>Giá Bán (VNĐ):</label><br>
+        <input type="number" th:field="*{price}" step="500" style="width: 100%; padding: 8px;" required>
+    </div>
+
+    <div style="margin-bottom: 15px;">
+        <label>Trạng Thái:</label><br>
+        <select th:field="*{available}" style="width: 100%; padding: 8px;">
+            <option value="true">Còn hàng</option>
+            <option value="false">Hết hàng</option>
+        </select>
+    </div>
+
+    <button type="submit" style="padding: 10px 20px; background-color: #4CAF50; color: white; border: none; cursor: pointer;">
+        Lưu Thay Đổi
+    </button>
+
+    <a th:href="@{/bai3/dishes}" style="margin-left: 10px; text-decoration: none; color: #555;">Hủy bỏ</a>
+</form>
+
+</body>
+</html>

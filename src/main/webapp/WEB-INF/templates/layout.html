@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title layout:title-pattern="$CONTENT_TITLE - $LAYOUT_TITLE">Nhà Hàng IT</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        .header { background-color: #333; color: white; padding: 20px; text-align: center; }
+        .footer { background-color: #333; color: white; padding: 10px; text-align: center; margin-top: 40px; }
+        .container { padding: 20px; min-height: 400px; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>🍱 Hệ Thống Nhà Hàng 5 Sao</h1>
+    <p>Thực đơn đa dạng - Phục vụ tận tâm</p>
+</div>
+
+<div class="container" layout:fragment="content">
+    <p>Đang tải nội dung...</p>
+</div>
+
+<div class="footer">
+    <p>© 2026 Bản quyền thuộc về Nhà Hàng IT. Hotline: 1900-xxxx</p>
+</div>
+
+</body>
+</html>
